@@ -4,6 +4,8 @@ Open-source running-form analysis for iOS and Android. All analysis is designed 
 
 **Status: pre-alpha.** This repository currently contains the v1 project skeleton only. Real pose inference, watch import, live Bluetooth, LLM feedback, and store submission are not implemented.
 
+Full product decisions live in [SPEC.md](SPEC.md).
+
 ## Privacy
 
 - Capture and analysis stay on the device.

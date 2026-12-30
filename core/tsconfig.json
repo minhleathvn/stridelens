@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["jest"],
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*.ts", "__tests__/**/*.ts"]
+}
